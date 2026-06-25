@@ -1,0 +1,252 @@
+{
+  "C001": {
+    "Coding": {"technology": 10},
+    "Drawing": {"design": 10, "creative_arts": 5},
+    "Writing": {"communication": 10},
+    "Teaching others": {"education": 10},
+    "Playing sports": {"leadership": 5},
+    "Organizing events": {"entrepreneurship": 10, "leadership": 5},
+    "Researching topics": {"research": 10},
+    "Socializing": {"psychology": 10, "communication": 5},
+    "Music": {"creative_arts": 10},
+    "Gaming": {"technology": 5, "design": 5}
+  },
+
+  "C002": {
+    "Science & Tech": {"technology": 10},
+    "Business & Finance": {"business": 10, "finance": 5},
+    "Health & Medicine": {"medical": 10},
+    "Law & Politics": {"law": 10},
+    "Arts & Design": {"design": 10},
+    "Psychology & Human Behavior": {"psychology": 10},
+    "Environment & Sustainability": {"environment": 10, "social_impact": 5}
+  },
+
+  "C003": {
+    "AI/Robotics": {"technology": 15},
+    "Entrepreneurship": {"entrepreneurship": 15},
+    "Medical procedures": {"medical": 15},
+    "Legal cases": {"law": 15},
+    "Graphic design": {"design": 15},
+    "Counseling people": {"psychology": 15},
+    "Environmental solutions": {"environment": 15}
+  },
+
+  "C004": {
+    "Sci-fi/Tech": {"technology": 10},
+    "Business biographies": {"business": 10},
+    "Medical dramas": {"medical": 10},
+    "Legal thrillers": {"law": 10},
+    "Art documentaries": {"design": 10},
+    "Psychological stories": {"psychology": 10},
+    "Environmental documentaries": {"environment": 10}
+  },
+
+  "C005": {
+    "Science experiments": {"technology": 10, "research": 5},
+    "Business cases": {"business": 10},
+    "Health projects": {"medical": 10},
+    "Law debates": {"law": 10, "communication": 5},
+    "Art projects": {"design": 10},
+    "Psychology surveys": {"psychology": 10},
+    "Environmental campaigns": {"social_impact": 10}
+  },
+
+  "C006": {
+    "Tech Club": {"technology": 10},
+    "Business Club": {"business": 10},
+    "Science Club": {"research": 10},
+    "Law Club": {"law": 10},
+    "Art Club": {"design": 10},
+    "Psychology Club": {"psychology": 10},
+    "Environment Club": {"environment": 10}
+  },
+
+  "C007": {
+    "Solving problems": {"technology": 10},
+    "Communicating clearly": {"communication": 10},
+    "Leading teams": {"leadership": 10},
+    "Creating art/design": {"design": 10},
+    "Analyzing data": {"research": 10},
+    "Understanding people": {"psychology": 10},
+    "Organizing events": {"entrepreneurship": 10}
+  },
+
+  "C008": {
+    "Coding": {"technology": 10},
+    "Public speaking": {"communication": 10},
+    "Writing": {"communication": 10},
+    "Drawing": {"design": 10},
+    "Calculating": {"technology": 5, "finance": 5},
+    "Empathizing": {"psychology": 10},
+    "Planning": {"entrepreneurship": 5, "leadership": 5}
+  },
+
+  "C009": {
+    "Math problems": {"technology": 10},
+    "Writing essays": {"communication": 10},
+    "Drawing sketches": {"design": 10},
+    "Explaining concepts": {"education": 10},
+    "Group coordination": {"leadership": 10},
+    "Researching": {"research": 10}
+  },
+
+  "C010": {
+    "Math": {"technology": 10},
+    "Physics": {"technology": 10},
+    "Chemistry": {"medical": 5, "research": 5},
+    "Biology": {"medical": 10},
+    "English": {"communication": 10},
+    "History": {"law": 5, "communication": 5},
+    "Art": {"design": 10},
+    "Computer Science": {"technology": 15}
+  },
+
+  "C011": {
+    "You're logical": {"technology": 10},
+    "You're creative": {"design": 10},
+    "You're empathetic": {"psychology": 10},
+    "You're organized": {"entrepreneurship": 10},
+    "You're persuasive": {"leadership": 10}
+  },
+
+  "C012": {
+    "Math": {"technology": 10},
+    "Physics": {"technology": 10},
+    "Chemistry": {"research": 10},
+    "Biology": {"medical": 10},
+    "Computer Science": {"technology": 15},
+    "English": {"communication": 10},
+    "History": {"law": 10},
+    "Economics": {"business": 10},
+    "Art": {"design": 10},
+    "Psychology": {"psychology": 10}
+  },
+
+  "C013": {
+    "Math": {"technology": -5},
+    "Physics": {"technology": -5},
+    "Chemistry": {"research": -5},
+    "Biology": {"medical": -5},
+    "English": {"communication": -5},
+    "History": {"law": -5},
+    "Art": {"design": -5},
+    "Computer Science": {"technology": -5}
+  },
+
+  "C014": {
+    "Math & Logic": {"technology": 10},
+    "Science & Tech": {"technology": 10},
+    "Language & Writing": {"communication": 10},
+    "Human Behavior": {"psychology": 10},
+    "Business & Finance": {"business": 10},
+    "Creative Arts": {"design": 10}
+  },
+
+  "C015": {
+    "1": {"medical": 0},
+    "2": {"medical": 2},
+    "3": {"medical": 5},
+    "4": {"medical": 8},
+    "5": {"medical": 10}
+  },
+
+  "C016": {
+    "Yes, Absolutely": {"communication": 10},
+    "Yes, but reluctantly": {"communication": 5},
+    "No, I avoid it": {"communication": 0}
+  },
+
+  "C017": {
+    "Office": {"business": 10},
+    "Lab": {"research": 10},
+    "Studio": {"design": 10},
+    "Outdoor": {"environment": 10},
+    "Remote": {"technology": 10},
+    "Hospital": {"medical": 10},
+    "Courtroom": {"law": 10}
+  },
+
+  "C018": {
+    "Mostly alone": {"technology": 5},
+    "Mostly teams": {"leadership": 10},
+    "Balanced mix": {"leadership": 5, "technology": 5}
+  },
+
+  "C019": {
+    "Fixed hours": {"business": 5},
+    "Flexible hours": {"entrepreneurship": 10},
+    "Night shifts": {"medical": 5},
+    "Seasonal projects": {"creative_arts": 10}
+  },
+
+  "C020": {
+    "1": {"leadership": 0},
+    "2": {"leadership": 2},
+    "3": {"leadership": 5},
+    "4": {"leadership": 8},
+    "5": {"leadership": 10}
+  },
+
+  "C021": {
+    "Logical": {"technology": 10},
+    "Creative": {"design": 10},
+    "Empathetic": {"psychology": 10},
+    "Organized": {"entrepreneurship": 10},
+    "Bold": {"leadership": 10},
+    "Curious": {"research": 10},
+    "Calm": {"psychology": 5}
+  },
+
+  "C022": {
+    "Analytical": {"technology": 10},
+    "Creative": {"design": 10},
+    "Social": {"psychology": 10},
+    "Organized": {"entrepreneurship": 10}
+  },
+
+  "C023": {
+    "Structured": {"technology": 10},
+    "Open-ended": {"design": 10},
+    "Mixed": {"entrepreneurship": 10}
+  },
+
+  "C024": {
+    "Plan carefully": {"leadership": 10},
+    "Adapt quickly": {"entrepreneurship": 10},
+    "Seek help": {"psychology": 10},
+    "Avoid": {}
+  },
+
+  "C025": {
+    "High salary": {"business": 10},
+    "Social impact": {"social_impact": 10},
+    "Creativity": {"design": 10},
+    "Leadership": {"leadership": 10},
+    "Stability": {"business": 5},
+    "Innovation": {"technology": 10}
+  },
+
+  "C026": {
+    "₹5-10L/year": {"education": 2},
+    "₹10-20L/year": {"business": 5},
+    "₹20-50L/year": {"technology": 8},
+    "₹50L+/year": {"entrepreneurship": 10}
+  },
+
+  "C027": {
+    "Yes, definitely": {"entrepreneurship": 15},
+    "Maybe later": {"entrepreneurship": 8},
+    "No, I want stability": {"business": 5}
+  },
+
+  "C028": {
+    "Heal people": {"medical": 15},
+    "Build technology": {"technology": 15},
+    "Create art": {"design": 15},
+    "Lead organizations": {"leadership": 15},
+    "Teach others": {"education": 15},
+    "Solve legal issues": {"law": 15},
+    "Protect environment": {"social_impact": 15}
+  }
+}

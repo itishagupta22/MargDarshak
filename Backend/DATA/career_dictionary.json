@@ -1,0 +1,330 @@
+{
+  "technology": {
+    "display_name": "Technology",
+    "growth": "Very High",
+    "subdomains": {
+      "artificial_intelligence": {
+        "careers": [
+          {
+            "name": "AI Engineer",
+            "salary_range": "12-60 LPA",
+            "growth": "Very High",
+            "skills": ["Python", "Machine Learning", "Deep Learning", "SQL"]
+          },
+          {
+            "name": "Machine Learning Engineer",
+            "salary_range": "10-50 LPA",
+            "growth": "Very High",
+            "skills": ["Python", "TensorFlow", "PyTorch"]
+          },
+          {
+            "name": "Data Scientist",
+            "salary_range": "10-45 LPA",
+            "growth": "Very High",
+            "skills": ["Python", "Statistics", "Data Analysis"]
+          }
+        ]
+      },
+
+      "software_development": {
+        "careers": [
+          {
+            "name": "Software Engineer",
+            "salary_range": "6-50 LPA",
+            "growth": "High",
+            "skills": ["DSA", "Java", "Python", "System Design"]
+          },
+          {
+            "name": "Full Stack Developer",
+            "salary_range": "8-40 LPA",
+            "growth": "High",
+            "skills": ["React", "Node.js", "Databases"]
+          }
+        ]
+      },
+
+      "cybersecurity": {
+        "careers": [
+          {
+            "name": "Cyber Security Analyst",
+            "salary_range": "8-35 LPA",
+            "growth": "High",
+            "skills": ["Networking", "Linux", "Security"]
+          }
+        ]
+      }
+    }
+  },
+
+  "business": {
+    "display_name": "Business",
+    "growth": "High",
+    "subdomains": {
+      "management": {
+        "careers": [
+          {
+            "name": "Product Manager",
+            "salary_range": "15-80 LPA",
+            "growth": "Very High",
+            "skills": ["Leadership", "Analytics", "Strategy"]
+          },
+          {
+            "name": "Management Consultant",
+            "salary_range": "12-70 LPA",
+            "growth": "High",
+            "skills": ["Problem Solving", "Business Strategy"]
+          }
+        ]
+      },
+
+      "entrepreneurship": {
+        "careers": [
+          {
+            "name": "Startup Founder",
+            "salary_range": "Unlimited",
+            "growth": "Variable",
+            "skills": ["Leadership", "Sales", "Execution"]
+          }
+        ]
+      }
+    }
+  },
+
+  "finance": {
+    "display_name": "Finance",
+    "growth": "High",
+    "subdomains": {
+      "investment": {
+        "careers": [
+          {
+            "name": "Investment Banker",
+            "salary_range": "15-100+ LPA",
+            "growth": "High",
+            "skills": ["Finance", "Valuation", "Excel"]
+          },
+          {
+            "name": "Portfolio Manager",
+            "salary_range": "12-80 LPA",
+            "growth": "High",
+            "skills": ["Investing", "Risk Analysis"]
+          }
+        ]
+      },
+
+      "accounting": {
+        "careers": [
+          {
+            "name": "Chartered Accountant",
+            "salary_range": "8-60 LPA",
+            "growth": "Stable",
+            "skills": ["Accounting", "Taxation"]
+          }
+        ]
+      }
+    }
+  },
+
+  "medical": {
+    "display_name": "Medical & Healthcare",
+    "growth": "High",
+    "subdomains": {
+      "clinical": {
+        "careers": [
+          {
+            "name": "Doctor",
+            "salary_range": "10-100+ LPA",
+            "growth": "High"
+          },
+          {
+            "name": "Surgeon",
+            "salary_range": "20-200+ LPA",
+            "growth": "High"
+          }
+        ]
+      },
+
+      "research": {
+        "careers": [
+          {
+            "name": "Biotechnologist",
+            "salary_range": "6-30 LPA",
+            "growth": "High"
+          }
+        ]
+      }
+    }
+  },
+
+  "law": {
+    "display_name": "Law",
+    "growth": "High",
+    "subdomains": {
+      "corporate_law": {
+        "careers": [
+          {
+            "name": "Corporate Lawyer",
+            "salary_range": "10-80 LPA",
+            "growth": "High"
+          }
+        ]
+      },
+
+      "judiciary": {
+        "careers": [
+          {
+            "name": "Judge",
+            "salary_range": "12-40 LPA",
+            "growth": "Stable"
+          }
+        ]
+      }
+    }
+  },
+
+  "design": {
+    "display_name": "Design",
+    "growth": "High",
+    "subdomains": {
+      "digital_design": {
+        "careers": [
+          {
+            "name": "UI UX Designer",
+            "salary_range": "6-35 LPA",
+            "growth": "High"
+          },
+          {
+            "name": "Graphic Designer",
+            "salary_range": "4-20 LPA",
+            "growth": "Moderate"
+          }
+        ]
+      }
+    }
+  },
+
+  "music": {
+    "display_name": "Music",
+    "growth": "Variable",
+    "subdomains": {
+      "performance": {
+        "careers": [
+          {
+            "name": "Singer",
+            "salary_range": "Variable"
+          },
+          {
+            "name": "DJ",
+            "salary_range": "5-50+ LPA"
+          }
+        ]
+      },
+
+      "production": {
+        "careers": [
+          {
+            "name": "Music Producer",
+            "salary_range": "6-60+ LPA"
+          },
+          {
+            "name": "Sound Engineer",
+            "salary_range": "4-25 LPA"
+          }
+        ]
+      }
+    }
+  },
+
+  "literature": {
+    "display_name": "Literature & Writing",
+    "subdomains": {
+      "writing": {
+        "careers": [
+          {
+            "name": "Author",
+            "salary_range": "Variable"
+          },
+          {
+            "name": "Screenwriter",
+            "salary_range": "6-50+ LPA"
+          },
+          {
+            "name": "Content Strategist",
+            "salary_range": "5-30 LPA"
+          }
+        ]
+      }
+    }
+  },
+
+  "education": {
+    "display_name": "Education",
+    "subdomains": {
+      "teaching": {
+        "careers": [
+          {
+            "name": "Professor",
+            "salary_range": "8-40 LPA"
+          },
+          {
+            "name": "Teacher",
+            "salary_range": "3-15 LPA"
+          }
+        ]
+      }
+    }
+  },
+
+  "psychology": {
+    "display_name": "Psychology",
+    "subdomains": {
+      "clinical": {
+        "careers": [
+          {
+            "name": "Clinical Psychologist",
+            "salary_range": "6-30 LPA"
+          },
+          {
+            "name": "Counselor",
+            "salary_range": "4-20 LPA"
+          }
+        ]
+      }
+    }
+  },
+
+  "sports": {
+    "display_name": "Sports",
+    "subdomains": {
+      "performance": {
+        "careers": [
+          {
+            "name": "Athlete",
+            "salary_range": "Variable"
+          },
+          {
+            "name": "Sports Coach",
+            "salary_range": "4-25 LPA"
+          }
+        ]
+      }
+    }
+  },
+
+  "environment": {
+    "display_name": "Environment",
+    "subdomains": {
+      "sustainability": {
+        "careers": [
+          {
+            "name": "Environmental Scientist",
+            "salary_range": "6-25 LPA"
+          },
+          {
+            "name": "Sustainability Consultant",
+            "salary_range": "8-35 LPA"
+          }
+        ]
+      }
+    }
+  }
+}

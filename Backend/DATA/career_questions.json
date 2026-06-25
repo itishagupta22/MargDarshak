@@ -1,0 +1,182 @@
+{
+  "assessment": "career",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "C001",
+      "type": "multi_select",
+      "question": "What activities do you enjoy doing in your free time?",
+      "options": ["Coding","Drawing","Writing","Teaching others","Playing sports","Organizing events","Researching topics","Socializing","Music","Gaming"]
+    },
+    {
+      "id": "C002",
+      "type": "single_select",
+      "question": "Which of these topics do you read about or watch videos on most often?",
+      "options": ["Science & Tech","Business & Finance","Health & Medicine","Law & Politics","Arts & Design","Psychology & Human Behavior","Environment & Sustainability"]
+    },
+    {
+      "id": "C003",
+      "type": "single_select",
+      "question": "If you could spend a day learning anything, what would you choose?",
+      "options": ["AI/Robotics","Entrepreneurship","Medical procedures","Legal cases","Graphic design","Counseling people","Environmental solutions"]
+    },
+    {
+      "id": "C004",
+      "type": "multi_select",
+      "question": "Which type of books/movies do you prefer?",
+      "options": ["Sci-fi/Tech","Business biographies","Medical dramas","Legal thrillers","Art documentaries","Psychological stories","Environmental documentaries"]
+    },
+    {
+      "id": "C005",
+      "type": "multi_select",
+      "question": "What kind of projects do you enjoy in school?",
+      "options": ["Science experiments","Business cases","Health projects","Law debates","Art projects","Psychology surveys","Environmental campaigns"]
+    },
+    {
+      "id": "C006",
+      "type": "single_select",
+      "question": "Which club would you join first?",
+      "options": ["Tech Club","Business Club","Science Club","Law Club","Art Club","Psychology Club","Environment Club"]
+    },
+    {
+      "id": "C007",
+      "type": "multi_select",
+      "question": "What do teachers/peers say you're best at?",
+      "options": ["Solving problems","Communicating clearly","Leading teams","Creating art/design","Analyzing data","Understanding people","Organizing events"]
+    },
+    {
+      "id": "C008",
+      "type": "single_select",
+      "question": "Which skill did you develop without much effort?",
+      "options": ["Coding","Public speaking","Writing","Drawing","Calculating","Empathizing","Planning"]
+    },
+    {
+      "id": "C009",
+      "type": "single_select",
+      "question": "What task do you complete faster than others?",
+      "options": ["Math problems","Writing essays","Drawing sketches","Explaining concepts","Group coordination","Researching"]
+    },
+    {
+      "id": "C010",
+      "type": "single_select",
+      "question": "In which subject do you consistently score highest?",
+      "options": ["Math","Physics","Chemistry","Biology","English","History","Art","Computer Science"]
+    },
+    {
+      "id": "C011",
+      "type": "single_select",
+      "question": "What feedback do you get most often?",
+      "options": ["You're logical","You're creative","You're empathetic","You're organized","You're persuasive"]
+    },
+    {
+      "id": "C012",
+      "type": "multi_select",
+      "question": "Which subjects do you enjoy most?",
+      "options": ["Math","Physics","Chemistry","Biology","Computer Science","English","History","Economics","Art","Psychology"]
+    },
+    {
+      "id": "C013",
+      "type": "single_select",
+      "question": "Which subject do you find most challenging?",
+      "options": ["Math","Physics","Chemistry","Biology","English","History","Art","Computer Science"]
+    },
+    {
+      "id": "C014",
+      "type": "multi_select",
+      "question": "Would you prefer a career using which subjects?",
+      "options": ["Math & Logic","Science & Tech","Language & Writing","Human Behavior","Business & Finance","Creative Arts"]
+    },
+    {
+      "id": "C015",
+      "type": "rating",
+      "question": "How much do you like lab work?",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "labels": ["Hate","Dislike","Neutral","Like","Love"]
+      }
+    },
+    {
+      "id": "C016",
+      "type": "single_select",
+      "question": "Do you enjoy writing essays/reports?",
+      "options": ["Yes, Absolutely","Yes, but reluctantly","No, I avoid it"]
+    },
+    {
+      "id": "C017",
+      "type": "single_select",
+      "question": "Preferred work environment?",
+      "options": ["Office","Lab","Studio","Outdoor","Remote","Hospital","Courtroom"]
+    },
+    {
+      "id": "C018",
+      "type": "single_select",
+      "question": "Do you prefer working alone or in teams?",
+      "options": ["Mostly alone","Mostly teams","Balanced mix"]
+    },
+    {
+      "id": "C019",
+      "type": "single_select",
+      "question": "Preferred work schedule?",
+      "options": ["Fixed hours","Flexible hours","Night shifts","Seasonal projects"]
+    },
+    {
+      "id": "C020",
+      "type": "rating",
+      "question": "Do you like high-pressure environments?",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "labels": ["No stress","Low","Moderate","High","Love challenge"]
+      }
+    },
+    {
+      "id": "C021",
+      "type": "multi_select",
+      "question": "How would friends describe you?",
+      "options": ["Logical","Creative","Empathetic","Organized","Bold","Curious","Calm"]
+    },
+    {
+      "id": "C022",
+      "type": "single_select",
+      "question": "Are you more...?",
+      "options": ["Analytical","Creative","Social","Organized"]
+    },
+    {
+      "id": "C023",
+      "type": "single_select",
+      "question": "Do you prefer structured or open-ended tasks?",
+      "options": ["Structured","Open-ended","Mixed"]
+    },
+    {
+      "id": "C024",
+      "type": "single_select",
+      "question": "How do you handle new situations?",
+      "options": ["Plan carefully","Adapt quickly","Seek help","Avoid"]
+    },
+    {
+      "id": "C025",
+      "type": "ranking",
+      "question": "What motivates you most in a career?",
+      "options": ["High salary","Social impact","Creativity","Leadership","Stability","Innovation"]
+    },
+    {
+      "id": "C026",
+      "type": "single_select",
+      "question": "Desired income level?",
+      "options": ["₹5-10L/year","₹10-20L/year","₹20-50L/year","₹50L+/year"]
+    },
+    {
+      "id": "C027",
+      "type": "single_select",
+      "question": "Do you want to start your own company?",
+      "options": ["Yes, definitely","Maybe later","No, I want stability"]
+    },
+    {
+      "id": "C028",
+      "type": "single_select",
+      "question": "What impact do you want to make?",
+      "options": ["Heal people","Build technology","Create art","Lead organizations","Teach others","Solve legal issues","Protect environment"]
+    }
+  ]
+}
