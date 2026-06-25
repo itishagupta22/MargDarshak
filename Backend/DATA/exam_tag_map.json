@@ -1,0 +1,291 @@
+{
+  "EXM001": {
+    "Engineering": {
+      "engineering": 10,
+      "jee_main": 10,
+      "jee_advanced": 9,
+      "bitsat": 8,
+      "viteee": 7,
+      "srmjeee": 6,
+      "comedk": 5,
+      "wbjee": 5,
+      "mht_cet": 5,
+      "kcet": 5,
+      "ts_eamcet": 5,
+      "ap_eapcet": 5,
+      "keam": 5,
+      "cuet_ug": 5
+    },
+    "Medical": {
+      "medical": 10,
+      "neet_ug": 10,
+      "aiims": 9,
+      "ini_cet": 8,
+      "jipmer": 7,
+      "cuet_ug": 6
+    },
+    "Management": {
+      "management": 10,
+      "cat": 10,
+      "xat": 9,
+      "snap": 8,
+      "nmat": 7,
+      "cmat": 6,
+      "mat": 5,
+      "ipmat": 5
+    },
+    "Law": {
+      "law": 10,
+      "clat": 10,
+      "ailet": 9,
+      "slat": 8,
+      "lsat_india": 7,
+      "cuet_ug": 6
+    },
+    "Design": {
+      "design": 10,
+      "nid_dat": 10,
+      "nift": 9,
+      "uceed": 8,
+      "ceed": 7
+    },
+    "Government": {
+      "government": 10,
+      "upsc_cse": 10,
+      "ssc_cgl": 9,
+      "ssc_chsl": 8,
+      "ibps_po": 7,
+      "sbi_po": 6,
+      "rrb_ntpc": 5
+    },
+    "Defence": {
+      "defence": 10,
+      "nda": 10,
+      "cds": 9,
+      "afcat": 8,
+      "agniveer": 7
+    },
+    "Study Abroad": {
+      "study_abroad": 10,
+      "sat": 10,
+      "act": 9,
+      "ielts": 8,
+      "toefl": 7,
+      "pte": 6,
+      "gre": 5,
+      "gmat": 5
+    },
+    "Commerce": {
+      "commerce": 10,
+      "ca_foundation": 10,
+      "cma_foundation": 9,
+      "cs_executive": 8,
+      "cuet_ug": 7
+    },
+    "Research": {
+      "research": 10,
+      "gate": 10,
+      "iit_jam": 9,
+      "csir_net": 8,
+      "ugc_net": 7
+    }
+  },
+  "EXM002": {
+    "India": {
+      "india": 10
+    },
+    "Abroad": {
+      "study_abroad": 10,
+      "sat": 8,
+      "ielts": 8,
+      "gre": 8,
+      "gmat": 8
+    }
+  },
+  "EXM003": {
+    "PCM": {
+      "engineering": 10
+    },
+    "PCB": {
+      "medical": 10
+    },
+    "Commerce": {
+      "commerce": 10,
+      "management": 8
+    },
+    "Arts": {
+      "law": 8,
+      "humanities": 10
+    }
+  },
+  "EXM004": {
+    "Engineer": {
+      "engineering": 10,
+      "jee_main": 10
+    },
+    "Doctor": {
+      "medical": 10,
+      "neet_ug": 10
+    },
+    "MBA": {
+      "management": 10,
+      "cat": 10
+    },
+    "Civil Services": {
+      "government": 10,
+      "upsc_cse": 10
+    }
+  },
+  "EXM005": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM006": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM007": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM008": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM009": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM010": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM011": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM012": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM013": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM014": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM015": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM016": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM017": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM018": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM019": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM020": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM021": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM022": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  },
+  "EXM023": {
+    "Yes": {
+      "confidence": 5
+    },
+    "No": {
+      "confidence": 0
+    }
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "assessment": "college",
+  "questions": [
+    {
+      "id": "CLG001",
+      "type": "single_choice",
+      "question": "What is your Class 10 GPA/marks?",
+      "required": true,
+      "options": [
+        "<70%",
+        "70-80%",
+        "80-90%",
+        "90%+"
+      ]
+    },
+    {
+      "id": "CLG002",
+      "type": "single_choice",
+      "question": "What is your Class 11 GPA/marks (if applicable)?",
+      "required": false,
+      "options": [
+        "<70%",
+        "70-80%",
+        "80-90%",
+        "90%+"
+      ]
+    },
+    {
+      "id": "CLG003",
+      "type": "single_choice",
+      "question": "What is your Class 12 estimated marks?",
+      "required": true,
+      "options": [
+        "<60%",
+        "60-70%",
+        "70-80%",
+        "80-90%",
+        "90%+"
+      ]
+    },
+    {
+      "id": "CLG004",
+      "type": "short_text",
+      "question": "Final Class 12 marks (if done)?",
+      "required": false,
+      "options": [
+        "Enter percentage"
+      ]
+    },
+    {
+      "id": "CLG005",
+      "type": "short_text",
+      "question": "Any subject-specific scores?",
+      "required": false,
+      "options": [
+        "e.g.",
+        "\"Math: 95%",
+        "Physics: 88%\""
+      ]
+    },
+    {
+      "id": "CLG006",
+      "type": "multiple_choice",
+      "question": "Which entrance exams did you take?",
+      "required": true,
+      "options": [
+        "JEE Main",
+        "JEE Advanced",
+        "NEET",
+        "CUET",
+        "State JEE",
+        "State NEET",
+        "CLAT",
+        "NDA",
+        "None"
+      ]
+    },
+    {
+      "id": "CLG007",
+      "type": "short_text",
+      "question": "Your JEE Main rank/score?",
+      "required": false,
+      "options": [
+        "Enter rank or score"
+      ]
+    },
+    {
+      "id": "CLG008",
+      "type": "short_text",
+      "question": "Your NEET rank/score?",
+      "required": false,
+      "options": [
+        "Enter rank or score"
+      ]
+    },
+    {
+      "id": "CLG009",
+      "type": "short_text",
+      "question": "Any other exam results?",
+      "required": false,
+      "options": [
+        "e.g.",
+        "\"CUET: 85%\""
+      ]
+    },
+    {
+      "id": "CLG010",
+      "type": "single_choice",
+      "question": "Preferred branch/course?",
+      "required": true,
+      "options": [
+        "CSE",
+        "ECE",
+        "ME",
+        "CE",
+        "MBBS",
+        "BBA",
+        "BA Law",
+        "BDesign",
+        "BSc",
+        "BCA",
+        "Not sure"
+      ]
+    },
+    {
+      "id": "CLG011",
+      "type": "multiple_choice",
+      "question": "Preferred state/location?",
+      "required": true,
+      "options": [
+        "Uttar Pradesh",
+        "Delhi",
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu",
+        "Gujarat",
+        "Rajasthan",
+        "Any",
+        "Home state only"
+      ]
+    },
+    {
+      "id": "CLG012",
+      "type": "single_choice",
+      "question": "Prefer metro or non-metro?",
+      "required": true,
+      "options": [
+        "Metro only",
+        "Non-metro only",
+        "Any"
+      ]
+    },
+    {
+      "id": "CLG013",
+      "type": "single_choice",
+      "question": "Hostel requirement?",
+      "required": true,
+      "options": [
+        "Must have hostel",
+        "Prefer hostel",
+        "No hostel needed"
+      ]
+    },
+    {
+      "id": "CLG014",
+      "type": "single_choice",
+      "question": "College distance from home?",
+      "required": false,
+      "options": [
+        "<50km",
+        "50-200km",
+        "200-500km",
+        "Any"
+      ]
+    },
+    {
+      "id": "CLG015",
+      "type": "multiple_choice",
+      "question": "Preferred college type?",
+      "required": true,
+      "options": [
+        "IIT",
+        "NIT",
+        "AIIMS",
+        "DU",
+        "State Govt",
+        "Private A-tier",
+        "Private B-tier",
+        "Any"
+      ]
+    },
+    {
+      "id": "CLG016",
+      "type": "single_choice",
+      "question": "Annual college budget (including fees + living)?",
+      "required": true,
+      "options": [
+        "<₹1L",
+        "₹1-5L",
+        "₹5-10L",
+        "₹10L+"
+      ]
+    },
+    {
+      "id": "CLG017",
+      "type": "single_choice",
+      "question": "Government vs Private preference?",
+      "required": true,
+      "options": [
+        "Government only",
+        "Private only",
+        "Any",
+        "Prefer Govt"
+      ]
+    },
+    {
+      "id": "CLG018",
+      "type": "single_choice",
+      "question": "Reserved category?",
+      "required": true,
+      "options": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ]
+    },
+    {
+      "id": "CLG019",
+      "type": "single_choice",
+      "question": "Gender?",
+      "required": true,
+      "options": [
+        "Male",
+        "Female",
+        "Other"
+      ]
+    },
+    {
+      "id": "CLG020",
+      "type": "single_choice",
+      "question": "Any financial aid needed?",
+      "required": false,
+      "options": [
+        "Yes",
+        "need scholarship; Yes",
+        "need loan; No",
+        "full payment"
+      ]
+    },
+    {
+      "id": "CLG021",
+      "type": "short_text",
+      "question": "Special needs requirements?",
+      "required": false,
+      "options": [
+        "e.g.",
+        "\"Wheelchair access\"",
+        "\"None\""
+      ]
+    },
+    {
+      "id": "CLG022",
+      "type": "single_choice",
+      "question": "Would you consider newer colleges?",
+      "required": false,
+      "options": [
+        "Yes",
+        "if good; No",
+        "only established; Maybe"
+      ]
+    }
+  ]
+}
